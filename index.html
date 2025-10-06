@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>RASA Chocolates</title>
+  <style>
+    /* === Base Style === */
+    body {
+      margin: 0;
+      font-family: "Poppins", "Helvetica Neue", Helvetica, Arial, sans-serif;
+      background-color: #fdfaf7;
+      color: #3e2f1c;
+      line-height: 1.6;
+      overflow-x: hidden;
+    }
+
+    /* === HERO SECTION (Visual Point 1) === */
+    header {
+      text-align: center;
+      padding: 100px 20px;
+      background-color: #3e2f1c;
+      color: #fdfaf7;
+      background-image: linear-gradient(rgba(0,0,0,0.3), rgba(0,0,0,0.3)),
+        url("https://images.unsplash.com/photo-1606313564200-e75d5e1dfb9c?auto=format&fit=crop&w=1200&q=80");
+      background-size: cover;
+      background-position: center;
+    }
+
+    header h1 {
+      font-size: 3.5em;
+      letter-spacing: 4px;
+      margin: 0;
+      text-transform: uppercase;
+    }
+
+    header p {
+      font-size: 1.2em;
+      color: #e9d9c3;
+      margin-top: 15px;
+    }
+
+    /* === ABOUT SECTION === */
+    section {
+      text-align: center;
+      padding: 60px 20px;
+      max-width: 900px;
+      margin: auto;
+    }
+
+    section h2 {
+      font-size: 2em;
+      margin-bottom: 20px;
+    }
+
+    section p {
+      font-size: 1.1em;
+    }
+
+    /* === GALLERY SECTION (Visual Point 2) === */
+    .gallery {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 20px;
+      padding: 60px 20px;
+      justify-items: center;
+    }
+
+    .gallery img {
+      width: 100%;
+      max-width: 280px;
+      height: 280px;
+      object-fit: cover;
+      border-radius: 20px;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .gallery img:hover {
+      transform: scale(1.05);
+      box-shadow: 0 6px 18px rgba(0, 0, 0, 0.2);
+    }
+
+    /* === COLLECTION SECTION === */
+    .collection {
+      background-color: #f8f3ee;
+      padding: 60px 20px;
+      text-align: center;
+    }
+
+    .collection h2 {
+      margin-bottom: 25px;
+      font-size: 2em;
+    }
+
+    .collection p {
+      font-size: 1.1em;
+      line-height: 1.8;
+    }
+
+    /* === FOOTER === */
+    footer {
+      text-align: center;
+      padding: 30px 20px;
+      background-color: #3e2f1c;
+      color: #fdfaf7;
+      font-size: 0.95em;
+    }
+
+    footer a {
+      color: #fdfaf7;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    /* === MEDIA QUERIES === */
+
+    /* Tablets and Medium Screens */
+    @media (max-width: 1024px) {
+      header h1 {
+        font-size: 3em;
+      }
+
+      section h2 {
+        font-size: 1.8em;
+      }
+
+      .gallery {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .gallery img {
+        height: 250px;
+      }
+    }
+
+    /* Mobile (iPhones, small devices) */
+    @media (max-width: 600px) {
+      header {
+        padding: 80px 15px;
+      }
+
+      header h1 {
+        font-size: 2.4em;
+        letter-spacing: 2px;
+      }
+
+      header p {
+        font-size: 1em;
+      }
+
+      section {
+        padding: 40px 15px;
+      }
+
+      section h2 {
+        font-size: 1.5em;
+      }
+
+      .gallery {
+        grid-template-columns: 1fr;
+        gap: 15px;
+        padding: 40px 15px;
+      }
+
+      .gallery img {
+        max-width: 90%;
+        height: auto;
+      }
+
+      .collection p {
+        font-size: 1em;
+      }
+
+      footer {
+        font-size: 0.85em;
+        padding: 25px 10px;
+      }
+    }
+
+    /* High-end iPhone optimization */
+    @media only screen 
+      and (min-device-width: 375px) 
+      and (max-device-width: 812px) 
+      and (-webkit-device-pixel-ratio: 3) {
+        header h1 {
+          font-size: 2.5em;
+        }
+        .gallery img {
+          border-radius: 18px;
+        }
+        footer {
+          font-size: 0.9em;
+        }
+    }
+  </style>
+</head>
+
+<body>
+  <!-- === HERO / VISUAL POINT 1 === -->
+  <header>
+    <h1>RASA</h1>
+    <p>Pure. Handcrafted. Divine Chocolates.</p>
+  </header>
+
+  <!-- === ABOUT SECTION === -->
+  <section>
+    <h2>About Us</h2>
+    <p>
+      <strong>RASA</strong> brings together purity, artistry, and indulgence.  
+      Each chocolate is a handcrafted masterpiece made with ethically sourced cocoa,  
+      embodying love and the spirit of fine craftsmanship.
+    </p>
+  </section>
+
+  <!-- === GALLERY / VISUAL POINT 2 === -->
+  <div class="gallery">
+    <img src="https://images.unsplash.com/photo-1606313564200-e75d5e1dfb9c?auto=format&fit=crop&w=600&q=80" alt="Dark Chocolate" />
+    <img src="https://images.unsplash.com/photo-1612197527762-4e6e85d6e3b1?auto=format&fit=crop&w=600&q=80" alt="Assorted Chocolates" />
+    <img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?auto=format&fit=crop&w=600&q=80" alt="Chocolate Bar" />
+    <img src="https://images.unsplash.com/photo-1627308595229-7830a5c91f9f?auto=format&fit=crop&w=600&q=80" alt="Hot Chocolate" />
+  </div>
+
+  <!-- === COLLECTION SECTION === -->
+  <div class="collection">
+    <h2>Our Collections</h2>
+    <p>
+      ✦ Classic Dark • 70% Cocoa <br />
+      ✦ Himalayan Salt Caramel <br />
+      ✦ Roasted Almond Delight <br />
+      ✦ Velvet Milk Cocoa
+    </p>
+  </div>
+
+  <!-- === FOOTER === -->
+  <footer>
+    <p>Contact us: <a href="tel:+919710008020">+91-9710008020</a></p>
+    <p>© 2025 RASA Chocolates. All Rights Reserved.</p>
+  </footer>
+</body>
+</html>
